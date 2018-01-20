@@ -1,0 +1,10 @@
+CREATE TABLE `admin_column_power` (
+  `ID` int(11) NOT NULL AUTO_INCREMENT COMMENT '编号Id',
+  `NAME` varchar(100) COLLATE utf8mb4_bin DEFAULT NULL COMMENT '名称',
+  `COLUMNID` int(11) DEFAULT '0' COMMENT '栏目id',
+  `SORT` int(11) DEFAULT '0' COMMENT '排序',
+  `ADDTIME` datetime DEFAULT NULL COMMENT '加入时间',
+  PRIMARY KEY (`ID`),
+  KEY `COLUMNID` (`COLUMNID`),
+  KEY `SORT` (`SORT`)
+) ENGINE=InnoDB AUTO_INCREMENT=669 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin COMMENT='系统栏目权限表(管理后台使用)';
