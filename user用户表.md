@@ -1,4 +1,4 @@
-**user(用户表)**：
+**user(passport用户表)**：
 CREATE TABLE `user`( 
 `ID` INT(10) NOT NULL COMMENT '用户ID' PRIMARY KEY AUTO_INCREMENT, 
 `TEL` CHAR(11) DEFAULT NULL COMMENT '手机号', 
